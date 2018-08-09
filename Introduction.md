@@ -1,0 +1,1 @@
+Menekel is just a simple application (CRUD service). But this repository contains a clean architecture of golang
